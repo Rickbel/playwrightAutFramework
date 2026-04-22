@@ -1,0 +1,87 @@
+# .gitignore para el proyecto Automation Tests
+# 
+# Este archivo especifica qué archivos y carpetas NO deben ser
+# cometidos al repositorio de Git.
+
+# ==================== NODE.JS ====================
+# Dependencias del proyecto
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ==================== RESULTADOS DE PRUEBAS ====================
+# Archivos generados por Playwright al ejecutar pruebas
+test-results/
+playwright-report/
+.auth/
+
+# Videos y screenshots de pruebas fallidas
+videos/
+screenshots/
+
+# ==================== IDE Y EDITORES ====================
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# WebStorm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Otros editores
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ==================== TYPESCRIPT ====================
+# Archivos compilados de TypeScript
+dist/
+*.d.ts
+*.map
+
+# ==================== ENTORNO ====================
+# Variables de entorno (si se usan archivos .env)
+.env.example
+.env.test
+.env
+.env.local
+.env.*.local
+
+# ==================== LOGS ====================
+# Archivos de log
+npm-debug.log
+npm-error.log
+yarn-error.log
+pnpm-error.log
+lerna-debug.log
+
+# ==================== SISTEMA ====================
+# Archivos del sistema
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# ==================== TEMPORAL ====================
+# Archivos temporales
+*.tmp
+*.temp
+.cache/
+temp/
+
+# Playwright
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/

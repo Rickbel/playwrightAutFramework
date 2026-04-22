@@ -1,0 +1,37 @@
+{
+  
+  "name": "parallel-careers-qa",
+  "version": "1.0.0",
+  "description": "Proyecto de automatización de pruebas para Parallel Careers usando Playwright y TypeScript con Page Object Model",
+  "main": "index.js",
+  "scripts": {
+  "test": "playwright test",
+  "test:chromium": "playwright test --project=chromium",
+  "test:firefox": "playwright test --project=firefox",
+  "test:ui": "playwright test --ui --ui-host=127.0.0.1 --ui-port=9323",
+  "test:ui:server": "playwright test --ui --ui-host=0.0.0.0 --ui-port=9323",
+  "test:debug": "playwright test --debug",
+  "report": "playwright show-report",
+  "export-pdf": "npx ts-node exportToPdf.ts",
+  "postinstall": "playwright install"
+  },
+  
+  "keywords": [
+  "playwright",
+  "typescript",
+  "automation",
+  "testing",
+  "page-object-model"
+  ],
+  
+  "dependencies": {
+  "dotenv": "^17.3.1",
+  "typescript": "^6.0.2"
+  },
+  "author": "Wilson Humerez QA Engineer",
+  "license": "ISC",
+  "devDependencies": {
+  "@playwright/test": "^1.59.0",
+  "@types/node": "^25.5.0"
+  }
+}
